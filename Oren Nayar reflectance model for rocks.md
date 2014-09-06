@@ -1,6 +1,6 @@
 http://glslsandbox.com/e#19724.1
 
-// oren-nayar
+    // oren-nayar
 		float roughness = 0.5;
 		float albedo = 1.0;
 		float roughness2 = roughness*roughness;
