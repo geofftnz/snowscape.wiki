@@ -1,5 +1,7 @@
 http://glslsandbox.com/e#19724.1
 
+rock: http://glslsandbox.com/e#19724.2
+
     // oren-nayar
 		float roughness = 0.5;
 		float albedo = 1.0;
