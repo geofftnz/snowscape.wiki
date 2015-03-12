@@ -8,3 +8,10 @@ split atmosphere 2: http://glslsandbox.com/e#23583.2
 
 
 http://glslsandbox.com/e#20848.0
+
+parameters for new sky:
+groundlevel: 0.96
+sun: rgb 5,5,5
+mie-brightness: 0.5
+mie-phase: 0.94
+rayleigh-brightness: 11.0
